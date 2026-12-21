@@ -1,36 +1,28 @@
 # Destava job search for AI agents
 
-Search current job postings from companies' own career sites, from Claude, ChatGPT, Cursor, Gemini, Grok or any MCP
-client. Free, and no account is needed to search.
-
-| | |
-|---|---|
-| MCP server | `https://destava.com/mcp` (streamable HTTP, no authentication) |
-| Docs | https://destava.com/mcp/docs |
-| Official MCP Registry | `com.destava/jobs` |
+Search current job postings from companies' own career sites with your AI assistant. Free, and no account is needed
+to search. [Destava for AI agents](https://destava.com/mcp/docs) has the details.
 
 ## Tools
 
 All three are read-only.
 
-- **`search_jobs`**: current postings for a role, skills and a place, up to 20 a call. Each carries the company's own
+- **search_jobs**: current postings for a role, skills and a place, up to 20 a call. Each carries the company's own
   link to apply, the day it was first seen, how often it was reposted, and level and pay where the company states them.
-- **`get_job`**: one posting by its link or ID. Open or closed (within the last 30 days), its age, reposts, the places
+- **get_job**: one posting by its link or ID. Open or closed (within the last 30 days), its age, reposts, the places
   it names and a short excerpt.
-- **`watch_search`**: a link that runs the same search every morning on your own Destava account. Nothing runs until
+- **watch_search**: a link that runs the same search every morning on your own Destava account. Nothing runs until
   you open it, sign in with Google and approve it.
 
 Ask, for example: "Find AI engineer jobs in San Francisco posted this week."
 
 ## As a Claude plugin
 
-This repository is also a Claude plugin, `destava`: the connector above and a skill,
-[`destava-job-search`](skills/destava-job-search), that tells Claude when to search, how to turn a request into
-the search's fields, how to show each job with the company's own link, and that no daily search runs
-until you approve it.
+This plugin is the Destava connector and a skill that tells Claude when to search, how to turn a request into the
+search's fields, how to show each job with the company's own link, and that no daily search runs until you approve it.
 
 **What it sends:** when Claude uses a tool, the search (what you're looking for, the place and the filters) or the
-posting link asked about, to `https://destava.com/mcp`. Never your conversation. The plugin runs no code on your
+posting link asked about, to Destava. Never your conversation. The plugin runs no code on your
 machine and stores nothing itself.
 
 ## Privacy
@@ -41,5 +33,4 @@ to 7 days. [Privacy Policy](https://destava.com/privacy) (section 8 covers searc
 
 ## About this repository
 
-It holds connection files only. The server is run by Destava (Xprtis LLC) at `destava.com` and is not open source; the
-files here are MIT licensed. Questions: ask@destava.com.
+The service is run by Destava (Xprtis LLC) and is not open source; the files here are MIT licensed. Questions: ask@destava.com.
