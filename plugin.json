@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "destava",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Search current job postings from companies' own career sites, check whether one is still open, and set up a daily search. Free, no account needed.",
   "author": {
     "name": "Destava",
