@@ -1,5 +1,3 @@
-<p align="center"><img src="assets/logo.png" alt="Destava" width="96"></p>
-
 # Destava job search for AI agents
 
 Search current job postings from companies' own career sites, from Claude, ChatGPT, Cursor, Gemini, Grok or any MCP
