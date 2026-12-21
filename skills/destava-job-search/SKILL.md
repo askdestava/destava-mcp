@@ -11,20 +11,8 @@ can this search run every morning. Searching needs no account and costs nothing.
 
 ## Which way to call it
 
-1. **The Destava MCP tools are connected** (`search_jobs`, `get_job`, `watch_search`, often shown under a `destava`
-   server): use them.
-2. **They are not:** call the same server over HTTP. `https://destava.com/mcp` answers one JSON-RPC message per POST,
-   with no sign-in and no handshake:
-
-   ```bash
-   curl -s https://destava.com/mcp \
-     -H 'content-type: application/json' -H 'accept: application/json, text/event-stream' \
-     -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"search_jobs","arguments":{"query":"data engineer","location":"Seattle","limit":10}}}'
-   ```
-
-   The answer is in `result.content[0].text`, itself a JSON string. Same shape for `get_job` and `watch_search`.
-3. If the user will search often, offer to connect it: `claude mcp add --transport http destava https://destava.com/mcp`
-   in Claude Code; other clients are listed at https://destava.com/mcp/docs.
+Use the Destava MCP tools this plugin connects: `search_jobs`, `get_job` and `watch_search`, under the `destava`
+server. Other clients are listed at https://destava.com/mcp/docs.
 
 ## The three tools
 
