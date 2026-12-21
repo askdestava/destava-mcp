@@ -17,21 +17,16 @@ All three are read-only.
   link to apply, the day it was first seen, how often it was reposted, and level and pay where the company states them.
 - **`get_job`**: one posting by its link or ID. Open or closed (within the last 30 days), its age, reposts, the places
   it names and a short excerpt.
-- **`watch_search`**: a link that sets up the same search every morning on your own Destava account. Nothing is set up
-  until you open it, sign in with Google and approve it.
+- **`watch_search`**: a link that runs the same search every morning on your own Destava account. Nothing runs until
+  you open it, sign in with Google and approve it.
 
-## Add it
-
-[Use Destava in your agent](https://destava.com/mcp/docs#add) has the steps for Claude, ChatGPT, Cursor, VS Code, Cline,
-Kilo Code, Gemini CLI, Grok and any other MCP client.
-
-Then ask, for example: "Find AI engineer jobs in San Francisco posted this week."
+Ask, for example: "Find AI engineer jobs in San Francisco posted this week."
 
 ## As a Claude plugin
 
 This repository is also a Claude plugin, `destava`: the connector above and a skill,
 [`destava-job-search`](skills/destava-job-search), that tells Claude when to search, how to turn a request into
-the search's fields, how to show each job with the company's own link, and that nothing is set up for a daily search
+the search's fields, how to show each job with the company's own link, and that no daily search runs
 until you approve it.
 
 **What it sends:** when Claude uses a tool, the search (what you're looking for, the place and the filters) or the
